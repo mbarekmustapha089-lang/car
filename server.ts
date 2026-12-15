@@ -223,7 +223,7 @@ async function startServer() {
         },
         purchase_units: [
           {
-            description: 'Automobildüfte — Automobildüfte',
+            description: 'Automobildüfte',
             amount: {
               currency_code: 'EUR',
               value: calculated.totalEur.toFixed(2),
