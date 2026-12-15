@@ -83,10 +83,7 @@ export const CollectionSection: React.FC<CollectionSectionProps> = ({
               Automobildüfte nach Duftfamilie
             </h2>
           </div>
-          <p className="text-sm text-[#5A5955] max-w-md">
-            Jeder Duft ist als komplettes Starter-Set mit Aluminium-Diffusor oder als
-            nachhaltiger Nachfüll-Flakon erhältlich.
-          </p>
+
         </div>
 
         {/* Interactive Filter, Search & Sort Toolbar */}
