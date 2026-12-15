@@ -61,7 +61,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Entwickelt für maximale Klarheit im Stadtverkehr und auf Serpentinen. Spritzige Zitrusöle aus Süditalien treffen auf herbe Teeblätter und mineralischen Moschus.',
     image: '/src/assets/images/product_bergamot_air_1797331231483.jpg',
-    imageAlt: 'VELORIS No. 02 gebürsteter Edelstahl-Diffusor neben mattiertem Glasflakon auf hellem Stein',
+    imageAlt: 'No. 02 gebürsteter Edelstahl-Diffusor neben mattiertem Glasflakon auf hellem Stein',
     durationDays: 40,
     intensity: 3,
     notes: {
@@ -104,7 +104,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Eine Hommage an klassische Grand-Tourer-Interieurs. Feine Gewürznoten heben den authentischen Charakter von unbehandeltem Sattelleder hervor und neutralisieren unerwünschte Gerüche.',
     image: '/src/assets/images/product_saddle_leather_1797331229676.jpg',
-    imageAlt: 'VELORIS No. 03 bronze eloxierter Zerstäuber und Apothekerflakon auf Travertin',
+    imageAlt: 'No. 03 bronze eloxierter Zerstäuber und Apothekerflakon auf Travertin',
     durationDays: 50,
     intensity: 4,
     notes: {
@@ -148,7 +148,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Wie eine frühe Passfahrt nach dem Sommerregen. Harzige Nadelhölzer aus dem Alpenraum sorgen für ein tiefes, erfrischendes Raumklima ganz ohne synthetische Kaugummi-Süße.',
     image: '/src/assets/images/product_alpine_pine_1797331229934.jpg',
-    imageAlt: 'VELORIS No. 04 tannengrüner Diffusor und Olivglas-Flakon auf hellem Beton',
+    imageAlt: 'No. 04 tannengrüner Diffusor und Olivglas-Flakon auf hellem Beton',
     durationDays: 45,
     intensity: 3,
     notes: {
@@ -191,7 +191,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Samtig, ruhig und umhüllend für Fahrten durch die Nacht. Hochkonzentrierter Amber trifft auf trockene Tonkabohne und schafft eine wohnliche Akustik für lange Distanzen.',
     image: '/src/assets/images/product_amber_velvet_1797331230543.jpg',
-    imageAlt: 'VELORIS No. 05 Graphit-Messing-Diffusor mit zwei Nachfüllkartuschen auf Travertinblock',
+    imageAlt: 'No. 05 Graphit-Messing-Diffusor mit zwei Nachfüllkartuschen auf Travertinblock',
     durationDays: 50,
     intensity: 5,
     notes: {
@@ -235,7 +235,7 @@ export const PRODUCTS: Product[] = [
     description:
       'Für Unentschlossene und Sammler: Testen Sie No. 01 bis No. 04 jeweils über mehrere Wochen im eigenen Fahrzeug. Jede Kartusche lässt sich magnetisch in unter fünf Sekunden wechseln.',
     image: null,
-    imageAlt: 'VELORIS Atelier Kennenlern-Set mit vier 10-ml-Flakons',
+    imageAlt: 'Atelier Kennenlern-Set mit vier 10-ml-Flakons',
     durationDays: 120,
     intensity: 3,
     notes: {
@@ -256,7 +256,7 @@ export const PRODUCTS: Product[] = [
       {
         id: 'refill-quartett',
         label: 'Nur Duft-Quartett (4 × 10 ml)',
-        subtitle: 'Ideal für bestehende VELORIS Diffusor-Besitzer',
+        subtitle: 'Ideal für bestehende Diffusor-Besitzer',
         priceEur: 54.0,
         inStock: true,
       },
