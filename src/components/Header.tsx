@@ -30,13 +30,6 @@ export const Header: React.FC<HeaderProps> = ({
     <header className="sticky top-0 z-40 bg-[#FAFAF8]/95 backdrop-blur-sm border-b border-[#E3E2DD]">
       <div className="max-w-[1280px] mx-auto px-6 h-16 flex items-center justify-between gap-8">
         {/* Zone 1: Single text wordmark */}
-        <a
-          href="#top"
-          className="font-display text-2xl font-semibold tracking-wider text-[#141413] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#193228] rounded-sm"
-        >
-          
-        </a>
-
         {/* Zone 2: 4 single-line navigation links */}
         <nav
           aria-label="Hauptnavigation"
