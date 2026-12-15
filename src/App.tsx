@@ -32,7 +32,7 @@ export default function App() {
   });
 
   const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
-  const [highlightedProductId, setHighlightedProductId] = useState<string | null>(null);
+  const highlightedProductId = null;
   const [cartOpen, setCartOpen] = useState(false);
   const [drawerInitialView, setDrawerInitialView] = useState<'cart' | 'receipt'>('cart');
 
