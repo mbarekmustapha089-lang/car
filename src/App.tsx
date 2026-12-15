@@ -147,7 +147,6 @@ export default function App() {
         <ScentCraftSection
           products={PRODUCTS}
           onSelectProduct={setSelectedProduct}
-          onHighlightProduct={(id) => setHighlightedProductId(id)}
         />
       </main>
 
