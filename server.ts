@@ -216,14 +216,14 @@ async function startServer() {
       const paypalPayload = {
         intent: 'CAPTURE',
         application_context: {
-          brand_name: 'VELORIS Manufaktur',
+          brand_name: 'Automobildüfte',
           locale: 'de-DE',
           shipping_preference: customer ? 'NO_SHIPPING' : 'GET_FROM_FILE',
           user_action: 'PAY_NOW',
         },
         purchase_units: [
           {
-            description: 'VELORIS Manufaktur — Automobildüfte',
+            description: 'Automobildüfte — Automobildüfte',
             amount: {
               currency_code: 'EUR',
               value: calculated.totalEur.toFixed(2),
@@ -384,7 +384,7 @@ async function startServer() {
         postalCity: ppPostalCity,
       };
 
-      const orderNumber = `VL-${Math.floor(1000 + Math.random() * 9000)}`;
+      const orderNumber = `AD-${Math.floor(1000 + Math.random() * 9000)}`;
       res.json({
         orderNumber,
         createdAt: new Date().toLocaleDateString('de-DE', {
@@ -434,7 +434,7 @@ async function startServer() {
       customerName: 'PayPal Express-Kunde (Sandbox)',
       email: 'sandbox-buyer@paypal.example',
       street: 'Lieferadresse aus PayPal-Konto',
-      postalCity: '70173 Stuttgart',
+      postalCity: 'Musterstadt',
     };
 
     const orderNumber = `VL-${Math.floor(1000 + Math.random() * 9000)}`;
@@ -476,7 +476,7 @@ async function startServer() {
   }
 
   app.listen(PORT, '0.0.0.0', () => {
-    console.log(`VELORIS server listening on http://0.0.0.0:${PORT}`);
+    console.log(`Autoduft-Shop server listening on http://0.0.0.0:${PORT}`);
   });
 }
 
