@@ -1,0 +1,6 @@
+{
+  "name": "VELORIS — Manufaktur für Automobildüfte",
+  "description": "Exklusive Autodüfte aus gefrästem Eloxal-Aluminium und IFRA-zertifizierten Parfumölen für anspruchsvolle Fahrzeuginnenräume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
