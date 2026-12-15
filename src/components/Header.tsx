@@ -34,7 +34,7 @@ export const Header: React.FC<HeaderProps> = ({
           href="#top"
           className="font-display text-2xl font-semibold tracking-wider text-[#141413] whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#193228] rounded-sm"
         >
-          VELORIS
+          
         </a>
 
         {/* Zone 2: 4 single-line navigation links */}
@@ -47,12 +47,6 @@ export const Header: React.FC<HeaderProps> = ({
             className="hover:text-[#141413] transition-colors duration-150 whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-[#141413]"
           >
             Kollektion
-          </a>
-          <a
-            href="#duftfinder"
-            className="hover:text-[#141413] transition-colors duration-150 whitespace-nowrap shrink-0 py-1 border-b border-transparent hover:border-[#141413]"
-          >
-            Duftfinder
           </a>
           <a
             href="#manufaktur"
@@ -105,13 +99,6 @@ export const Header: React.FC<HeaderProps> = ({
             className="py-2 border-b border-[#E3E2DD]/60"
           >
             Kollektion
-          </a>
-          <a
-            href="#duftfinder"
-            onClick={() => setMobileMenuOpen(false)}
-            className="py-2 border-b border-[#E3E2DD]/60"
-          >
-            Duftfinder
           </a>
           <a
             href="#manufaktur"
