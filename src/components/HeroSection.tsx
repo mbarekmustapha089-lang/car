@@ -1,5 +1,4 @@
 import React, { useState } from 'react';
-import { ArrowRight } from 'lucide-react';
 import { HERO_IMAGE_PATH } from '../data/products';
 
 export const HeroSection: React.FC = () => {
