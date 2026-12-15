@@ -75,7 +75,7 @@ export const ProductVisual: React.FC<ProductVisualProps> = ({ product, className
                 fontFamily="sans-serif"
                 letterSpacing="0.8"
               >
-                VELORIS
+                
               </text>
               <text
                 x={bottle.x + 18}
