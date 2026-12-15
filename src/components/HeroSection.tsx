@@ -23,6 +23,22 @@ export const HeroSection: React.FC = () => {
               Feine Parfümerie für das Interieur.
             </h1>
 
+            <div className="max-w-xl space-y-4 text-sm sm:text-base leading-relaxed text-[#5A5955]">
+              <p>
+                Gestalte individuelle Duftanhänger für Deutschland, Türkei, Albanien,
+                Italien, Griechenland, Bosnien oder Bulgarien – oder entdecke unsere
+                edlen Flaschendüfte!
+              </p>
+              <p>
+                <strong className="text-[#141413]">Auch für Vereine und Firmen:</strong>{' '}
+                Wir gestalten Duftanhänger ganz nach euren Wünschen – mit Vereinswappen,
+                Firmenlogo, eigenem Design oder individueller Grafik. Perfekt als
+                Werbeartikel, Fanartikel oder persönliches Geschenk.
+              </p>
+              <p className="font-semibold text-[#141413]">
+                Dein Design. Dein Logo. Dein Duft!
+              </p>
+            </div>
           </div>
 
           {/* Right studio photograph */}
