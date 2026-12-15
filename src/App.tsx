@@ -144,10 +144,7 @@ export default function App() {
           highlightedProductId={highlightedProductId}
         />
 
-        <ScentCraftSection
-          products={PRODUCTS}
-          onSelectProduct={setSelectedProduct}
-        />
+        <ScentCraftSection />
       </main>
 
       <Footer />
