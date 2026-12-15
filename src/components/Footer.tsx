@@ -6,10 +6,10 @@ export const Footer: React.FC = () => {
       <div className="max-w-[1280px] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         <div className="md:col-span-5">
           <span className="font-display text-2xl font-semibold tracking-wider text-[#141413] block mb-2">
-            VELORIS
+            
           </span>
           <p className="text-xs text-[#5A5955] max-w-sm leading-relaxed">
-            Manufaktur für Automobildüfte in Stuttgart. Entwickelt für natürliche
+            Manufaktur für Automobildüfte. Entwickelt für natürliche
             Innenraummaterialien und langanhaltende, saubere Kaltvernebelung.
           </p>
         </div>
@@ -41,7 +41,7 @@ export const Footer: React.FC = () => {
 
       <div className="border-t border-[#E3E2DD]">
         <div className="max-w-[1280px] mx-auto px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#5A5955]">
-          <span>© 2026 VELORIS Manufaktur GmbH</span>
+          <span>© 2026</span>
           <span>IFRA-konforme Parfumöle · Eloxiertes Aluminium</span>
         </div>
       </div>
