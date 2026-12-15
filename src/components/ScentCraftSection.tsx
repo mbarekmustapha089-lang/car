@@ -1,20 +1,6 @@
 import React from 'react';
-import { Product } from '../types/shop';
 
-interface ScentCraftSectionProps {
-  products: Product[];
-  onSelectProduct: (product: Product) => void;
-}
-
-export const ScentCraftSection: React.FC<ScentCraftSectionProps> = ({
-  products,
-  onSelectProduct,
-}) => {
-  const [selectedMood, setSelectedMood] = useState<DrivingMood>('souveraen');
-
-  const currentMood = MOOD_OPTIONS.find((m) => m.id === selectedMood) ?? MOOD_OPTIONS[0];
-  const recommendedProduct =
-    products.find((p) => p.id === currentMood.recommendedId) ?? products[0];
+export const ScentCraftSection: React.FC = () => {
 
   return (
     <>
