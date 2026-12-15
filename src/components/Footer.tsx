@@ -5,9 +5,6 @@ export const Footer: React.FC = () => {
     <footer className="border-t border-[#E3E2DD] bg-[#F1F1EE]">
       <div className="max-w-[1280px] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
         <div className="md:col-span-5">
-          <span className="font-display text-2xl font-semibold tracking-wider text-[#141413] block mb-2">
-            
-          </span>
           <p className="text-xs text-[#5A5955] max-w-sm leading-relaxed">
             Manufaktur für Automobildüfte. Entwickelt für natürliche
             Innenraummaterialien und langanhaltende, saubere Kaltvernebelung.
@@ -20,9 +17,6 @@ export const Footer: React.FC = () => {
           </p>
           <a href="#kollektion" className="block hover:text-[#141413] transition-colors">
             Signature Düfte
-          </a>
-          <a href="#duftfinder" className="block hover:text-[#141413] transition-colors">
-            Duftberater
           </a>
           <a href="#manufaktur" className="block hover:text-[#141413] transition-colors">
             Nachfüllsystem
