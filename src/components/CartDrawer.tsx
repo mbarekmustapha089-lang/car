@@ -632,7 +632,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                   required
                   value={postalCity}
                   onChange={(e) => setPostalCity(e.target.value)}
-                  placeholder="70173 Stuttgart"
+                  placeholder="PLZ und Ort"
                   className="w-full px-3 py-2.5 text-sm bg-white border border-[#E3E2DD] rounded-md text-[#141413] focus:outline-none focus:border-[#193228]"
                 />
               </div>
@@ -707,7 +707,7 @@ export const CartDrawer: React.FC<CartDrawerProps> = ({
                 </div>
                 <p className="text-xs text-[#5A5955] leading-relaxed">
                   Vielen Dank, {lastOrder.customerName}. Ihr Paket wird in unserer
-                  Stuttgarter Manufaktur verpackt und an {lastOrder.street},{' '}
+                  von uns verpackt und an {lastOrder.street},{' '}
                   {lastOrder.postalCity} versandt.
                 </p>
               </div>
